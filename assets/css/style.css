@@ -1,0 +1,82 @@
+/**
+ * Related Post Plugin Styles
+ *
+ * @package RelatedPost
+ */
+
+.related-post-container {
+	margin: 0;
+	padding: 0;
+}
+
+.related-post-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.related-post-item {
+	display: flex;
+	margin-bottom: 15px;
+	padding-bottom: 15px;
+	border-bottom: 1px solid #eee;
+}
+
+.related-post-item:last-child {
+	margin-bottom: 0;
+	padding-bottom: 0;
+	border-bottom: none;
+}
+
+.related-post-thumbnail {
+	flex-shrink: 0;
+	margin-right: 15px;
+}
+
+.related-post-thumbnail img {
+	display: block;
+	width: 80px;
+	height: 80px;
+	object-fit: cover;
+	border-radius: 4px;
+}
+
+.related-post-content {
+	flex: 1;
+}
+
+.related-post-title {
+	margin: 0 0 5px 0;
+	font-size: 16px;
+	line-height: 1.4;
+}
+
+.related-post-title a {
+	text-decoration: none;
+	color: #333;
+	transition: color 0.3s ease;
+}
+
+.related-post-title a:hover {
+	color: #0073aa;
+}
+
+.related-post-date {
+	display: block;
+	font-size: 12px;
+	color: #666;
+	margin-top: 5px;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+	.related-post-thumbnail img {
+		width: 60px;
+		height: 60px;
+	}
+
+	.related-post-title {
+		font-size: 14px;
+	}
+}
+
